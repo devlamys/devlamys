@@ -2,6 +2,8 @@
   Hi 👋, I'm Muhammed Lamees
 </h1>
 
+<img src='https://flying-git.com/devlamys.svg' />
+
 <h3 align="center">
   Software Developer | Problem Solver | Continuous Learner | Creative Developer
 </h3>
